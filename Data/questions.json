@@ -1,0 +1,18 @@
+[
+  {
+    "questionText": "What is 5 + 3?",
+    "options": ["5", "8", "9", "7"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "questionText": "What color is the sky on a clear day?",
+    "options": ["Blue", "Red", "Green", "Yellow"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "questionText": "How many legs does a spider have?",
+    "options": ["6", "8", "10", "12"],
+    "correctAnswerIndex": 1
+  }
+]
+
